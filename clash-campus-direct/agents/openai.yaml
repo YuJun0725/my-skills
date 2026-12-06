@@ -1,0 +1,4 @@
+interface:
+  display_name: "Clash 校园网直连"
+  short_description: "在 Windows 上保持虚拟网卡开启，为指定校园网网站配置和验证直连"
+  default_prompt: "用 $clash-campus-direct 帮我给这个校园网网址配置直连，保持 Clash 虚拟网卡开启。"
