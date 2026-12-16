@@ -1,0 +1,4 @@
+interface:
+  display_name: "VideoKnown"
+  short_description: "阅读本地与 B 站视频，结合字幕、局部画面和连续帧核对细节"
+  default_prompt: "请用 $videoknown 阅读这个视频，结合画面与字幕说明重点并标出关键时间。"

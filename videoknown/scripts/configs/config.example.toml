@@ -1,0 +1,7 @@
+# Copy to <VIDEOKNOWN_HOME>/data/config.toml. Settings only affect the project.
+max_frames = 30
+max_chars = 5000
+timeout = 40
+temp_bytes = 1000000000
+diff = 8.0
+cols = 3

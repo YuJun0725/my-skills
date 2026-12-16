@@ -1,0 +1,30 @@
+[project]
+name = "videoknown"
+version = "0.5.0"
+description = "Evidence-first video reading tools for agents"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "typer>=0.16,<1", "pydantic>=2.10,<3", "numpy>=2,<3",
+  "opencv-python-headless>=4.10,<5", "pillow>=11",
+  "pysubs2>=1.8,<2", "tiktoken>=0.9,<1"
+]
+
+[project.optional-dependencies]
+network = ["yt-dlp>=2025.1", "requests>=2.32,<3"]
+
+ocr = ["rapidocr>=3.4,<4", "onnxruntime>=1.20,<2"]
+asr = ["faster-whisper>=1.1,<2"]
+browser = ["playwright>=1.48,<2"]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff", "pyyaml"]
+
+[project.scripts]
+videoknown = "videoknown.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 100
